@@ -1,26 +1,28 @@
 # FjordBootCamp for Omarchy
 
-[フィヨルドブートキャンプ](https://bootcamp.fjord.jp/)のイラストを使った[Omarchy](https://omarchy.org/)のライトテーマです。白い背景に濃い藍色の文字を合わせ、ウィンドウの枠やカーソルに青紫を使っています。
+A light theme for [Omarchy](https://omarchy.org/) featuring illustrations from [FjordBootCamp](https://bootcamp.fjord.jp/), a programming school in Japan. The theme pairs dark indigo text on white with blue-violet window borders and a matching cursor.
 
-![黄色いFBCの旗を掲げて歩く一行と、Rubyのコードを表示した端末](preview.png)
+![A terminal displaying Ruby code beside a group walking with a yellow FBC flag](preview.png)
 
-## インストール
+## Installation
 
-次のコマンドでテーマをインストールすると、そのままデスクトップに適用されます。
+Run this command to install and apply the theme.
 
 ```sh
 omarchy theme install https://github.com/fjordllc/omarchy-fjordbootcamp-theme.git
 ```
 
-別のテーマから戻すときは次のコマンドを使います。
+To switch back to FjordBootCamp later, run the following command.
 
 ```sh
 omarchy theme set fjordbootcamp
 ```
 
-## 壁紙
+## Wallpapers
 
-[街並みと黄色い旗](backgrounds/1-parade.jpg)と[青い線画](backgrounds/2-original.jpg)の2枚を収録しています。どちらも2560 × 1440ピクセルです。
+Choose between two 2560 × 1440 wallpapers, [a streetscape with a yellow FBC flag](backgrounds/1-parade.jpg) and [a blue line drawing](backgrounds/2-original.jpg).
+
+Run this command to switch wallpapers.
 
 ```sh
 omarchy theme bg next
