@@ -20,7 +20,7 @@ omarchy theme set fjordbootcamp
 
 ## Wallpapers
 
-Choose between two 2560 × 1440 wallpapers, [a streetscape with a yellow FBC flag](backgrounds/1-parade.jpg) and [a blue line drawing](backgrounds/2-original.jpg).
+Choose between two 3840 × 2160 lossless PNG wallpapers, [a streetscape with a yellow FBC flag](backgrounds/1-parade.png) and [a blue line drawing](backgrounds/2-original.png).
 
 Run this command to switch wallpapers.
 
